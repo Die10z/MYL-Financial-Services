@@ -79,6 +79,14 @@ Pendiente de contenido (bloqueado por la empresa):
 
 ## Decisiones registradas
 
+### Publicación sin datos de contacto directos (2026-12-24)
+
+- Teléfonos, correo y redes de relleno eliminados del pie; el contacto es el
+  formulario (Formspree). Se agregarán cuando la empresa los facilite.
+- Quitados el `noindex` y el bloqueo de `robots.txt` (sustituye lo dicho en el Paso 7).
+- `og:locale` pasa a `es_CR`: la empresa está en Costa Rica.
+- Los cuatro servicios están confirmados por la empresa.
+
 ### Logo del header como enlace al inicio (2026-10-30)
 
 Por convención de navegación (el logo siempre vuelve al inicio), el bloque

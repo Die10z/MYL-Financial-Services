@@ -3,7 +3,7 @@
 Documento vivo. Complementa la bitácora del proyecto (`Bitacora_Proyecto_MYL.txt`)
 con el estado real del código y el orden de trabajo acordado.
 
-- **Repositorio:** https://github.com/Die10z/MYL-Financial-Services
+- **Repositorio:** https://github.com/nelsonaraya-dev/MYL-Financial-Services
 - **Rama:** `main`
 - **Actualizado:** 2026-10-30
 
@@ -189,7 +189,7 @@ Bloqueado por la empresa.
 
 - Repo **público** y GitHub Pages activo desde `main` / `(root)`.
 - `.nojekyll` para que Pages sirva los archivos sin procesarlos con Jekyll.
-- **Sitio live:** https://die10z.github.io/MYL-Financial-Services/
+- **Sitio live:** https://nelsonaraya-dev.github.io/MYL-Financial-Services/
 - Verificado tras el deploy: las 4 páginas y los 9 recursos responden 200,
   el header unificado, `aria-current`, `role="dialog"` y el `action` del
   formulario apuntando a `https://formspree.io/f/xzeearqo`.
